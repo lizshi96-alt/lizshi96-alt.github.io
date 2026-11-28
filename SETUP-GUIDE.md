@@ -109,7 +109,8 @@ Once you leave Wix you'll want the domain somewhere you control directly. Good l
 | `index.html` | About me, Explore cards, contact |
 | `teaching.html` | Courses at Northeastern and Bentley |
 | `evaluations.html` | TRACE and SETS evaluations and student comments (PDFs in `files/`) |
-| `learning-lab.html` | Learning Lab International online courses and YouTube |
+| `learning-lab.html` | Learning Lab International: online courses, pricing plans, YouTube |
+| `lecture-notes.html` | Lecture Notes for Online Teaching, Dec 2023 (15 PDFs in `files/lecture-notes/`); not in the menu, linked from Learning Lab |
 | `advising.html` | Research Advisory |
 | `study-abroad.html` | Dialogue of Civilizations: Study Abroad in China |
 | `CNAME` | Tells GitHub Pages your domain. Don't delete it. |

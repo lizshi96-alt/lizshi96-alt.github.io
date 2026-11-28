@@ -123,8 +123,23 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .card p { color: var(--muted); font-size: .96rem; margin-bottom: 0; }
 .card .more { margin-top: auto; padding-top: 14px; color: var(--accent); font-weight: 600; font-size: .9rem; }
 
+/* cards with an image on top */
+.card-media { padding: 0; overflow: hidden; }
+.card-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.card-media h3, .card-media p { padding: 0 22px; }
+.card-media h3 { margin-top: 18px; }
+.card-media .more { padding: 14px 22px 20px; }
+
 /* course list */
-.course { border-top: 1px solid var(--line); padding: 24px 0; }
+.course {
+  border-top: 1px solid var(--line); padding: 24px 0;
+  display: grid; grid-template-columns: 200px 1fr; gap: 24px; align-items: start;
+}
+.course-thumb { width: 200px; aspect-ratio: 23 / 15; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
+@media (max-width: 640px) {
+  .course { grid-template-columns: 1fr; gap: 14px; }
+  .course-thumb { width: 100%; max-width: 360px; }
+}
 .course:last-child { border-bottom: 1px solid var(--line); }
 .course-meta { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 10px; }
 .tag {
@@ -144,6 +159,28 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
   border: 1px solid var(--line); text-decoration: none; color: var(--text);
 }
 .pill-links a:hover { border-color: var(--accent); color: var(--accent); }
+
+/* numbered lecture notes */
+.notes {
+  list-style: none; counter-reset: day; padding: 0; margin: 0;
+  display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+.notes li { counter-increment: day; }
+.notes a {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  color: var(--text); text-decoration: none; font-weight: 500;
+}
+.notes a::before {
+  content: counter(day); flex: none; display: grid; place-items: center;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: .9rem;
+}
+.notes a:hover { border-color: var(--accent); color: var(--accent); }
+
+/* pricing plans */
+.price { font-family: var(--serif); font-size: 2rem; font-weight: 600; color: var(--text); margin: 4px 0 6px; }
+.card .note { font-size: .85rem; }
 
 /* contact */
 .contact {
