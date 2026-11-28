@@ -29,6 +29,10 @@ Also, while you can still log in to Wix, **copy the text from your members-only 
 
 ## Part 2: Put the site online with GitHub Pages (free, about 15 minutes)
 
+✅ **Done (Nov 27, 2026):** the site is live at <https://lizshi96-alt.github.io>, published from the repository <https://github.com/lizshi96-alt/lizshi96-alt.github.io> (GitHub account `lizshi96-alt`). In the steps below, USERNAME means `lizshi96-alt`. Steps 1–5 are kept only for reference.
+
+> The `CNAME` file was removed for now so the site can be checked at the github.io address. In Part 3, step 7, setting the custom domain in GitHub adds it back automatically.
+
 GitHub Pages hosts simple websites like this one for free, with HTTPS.
 
 1. **Create a GitHub account** at <https://github.com/signup>. Pick your username carefully: your backup address will be `USERNAME.github.io`.
@@ -63,7 +67,7 @@ This changes the domain's DNS settings, its "address book entry", so visitors go
 
 5. In the **CNAME (Aliases)** section, set host **`www`** to point to **`USERNAME.github.io`** (your GitHub username). Edit the existing `www` entry if there is one.
 6. **Save.** Leave the MX (email) records alone.
-7. Back in GitHub: **Settings → Pages → Custom domain**. It should show `www.xiaolinshi.info` (type it in and click **Save** if not). Wait until the DNS check shows a green tick. This can take from 10 minutes up to 24 hours. Then tick **Enforce HTTPS**.
+7. Back in GitHub (<https://github.com/lizshi96-alt/lizshi96-alt.github.io/settings/pages>): under **Custom domain**, type `www.xiaolinshi.info` and click **Save**. Or just ask Claude to do it. Wait until the DNS check shows a green tick. This can take from 10 minutes up to 24 hours. Then tick **Enforce HTTPS**.
 
 Now both `xiaolinshi.info` and `www.xiaolinshi.info` open your new site. 🎉
 
