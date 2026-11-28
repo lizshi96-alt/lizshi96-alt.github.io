@@ -155,6 +155,15 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .contact dd { margin: 0; word-break: break-word; }
 @media (max-width: 520px) { .contact dl { grid-template-columns: 1fr; } .contact dd { margin-bottom: 8px; } }
 
+/* video */
+.video { margin: 0; max-width: 760px; }
+.video video {
+  width: 100%; aspect-ratio: 16 / 9; display: block;
+  background: #000; border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+}
+.video figcaption { margin-top: 10px; color: var(--muted); font-size: .9rem; }
+
 blockquote {
   margin: 1.2em 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--accent);
   color: var(--muted); font-family: var(--serif); font-style: italic;
